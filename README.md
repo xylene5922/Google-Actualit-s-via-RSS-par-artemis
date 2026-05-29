@@ -1,17 +1,21 @@
 Artemis
 
   
-Google ActualitÈs via RSS
-…crit par Artemis
+Google Actualit√©s via RSS
+√âcrit par Artemis
 
 
-En 2013, Google avait dÈcidÈ de mettre en sommeil son service díalertes, Google Alerts. Je vous avais alors expliquÈ en quoi le RSS constituait une menace Èconomique pour Google. 1 an plus tÙt, en 2012, je vous avais fourni les modalitÈs pour suivre les agences de presse au travers du portail díactualitÈs Google News.
+En 2013, Google avait d√©cid√© de mettre en sommeil son service d‚Äôalertes, Google Alerts. Je vous avais alors expliqu√© en quoi le RSS constituait une menace √©conomique pour Google. 1 an plus t√¥t, en 2012, je vous avais fourni les modalit√©s pour suivre les agences de presse au travers du portail d‚Äôactualit√©s Google News.
 
-En allant piocher dans une vieille base de donnÈes, jíai retrouvÈ la maniËre de suivre Google News par fil RSS. Par exemple, si vous voulez suivre mon actualitÈ dans Google News, vous disposez de ce lien :
+En allant piocher dans une vieille base de donn√©es, j‚Äôai retrouv√© la mani√®re de suivre Google News par fil RSS. Par exemple, si vous voulez suivre mon actualit√© dans Google News, vous disposez de ce lien :
 
 https://news.google.com/rss/search?q=%22marian%20okolski%22&num=100&hl=fr&gl=FR&ceid=FR:frhttps://news.google.com/news?q=%22marian%20okolski%22&num=100&output=rss
-Les agrÈgateurs RSS vous permettront de dÈcupler votre productivitÈ dans le cadre de vos activitÈs de veille concurrentielle et de Community Management.
- google alt="Google ActualitÈs via RSS" width="590" height="160" />
+
+Les agr√©gateurs RSS vous permettront de d√©cupler votre productivit√© dans le cadre de vos activit√©s de veille concurrentielle et de Community Management.
+
+<img width="200" height="282" alt="2" src="https://github.com/user-attachments/assets/3e55e81f-82d7-4173-a9f6-fba150fc6d1d" />
+
 
 tuto ecrit le 28 mai 2026
+
 Artemis
